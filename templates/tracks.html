@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <h2>Available tracks</h2>
+  <div class="track-list">
+    {% for track in tracks %}
+      <article class="track-card">
+        <h3>{{ track.name }}</h3>
+        <p>{{ track.district }} · {{ track.owner }}</p>
+        <p class="price">{{ track.price_per_hour }} € / hour</p>
+      </article>
+    {% endfor %}
+  </div>
+{% endblock %}

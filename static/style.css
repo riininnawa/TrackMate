@@ -1,0 +1,29 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  background: #f5f5f5;
+  color: #222;
+}
+
+header {
+  background: #d9531e;
+  color: white;
+  padding: 1.5rem 2rem;
+}
+
+header h1 { margin: 0; }
+header p { margin: 0.25rem 0 0; }
+
+main { max-width: 800px; margin: 2rem auto; padding: 0 1rem; }
+
+.track-list { display: grid; gap: 1rem; }
+
+.track-card {
+  background: white;
+  padding: 1rem 1.25rem;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.track-card h3 { margin: 0 0 0.5rem; }
+.price { font-weight: bold; color: #d9531e; }
